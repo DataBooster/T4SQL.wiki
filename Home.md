@@ -1,1 +1,1 @@
-../blob/master/docs/Home.html
+[Wiki](../blob/master/docs/Home.html)
